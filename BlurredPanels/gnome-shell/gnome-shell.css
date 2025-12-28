@@ -1,0 +1,197 @@
+/* ===================================================================
+ * GNOME Shell Panel Dropdown Blur - macOS Sequoia Style
+ * Author: Michiel Van Haegenborgh (michielvha)
+ * Compatible with: GNOME 46 + Blur my Shell extension
+ * GitHub: https://github.com/michielvha/gnome-panel-blur-theme
+ * License: MIT
+ * =================================================================== */
+
+/* ============================================
+ * POPUP MENU WRAPPER
+ * ============================================ */
+
+.popup-menu-content {
+    background-color: rgba(28, 28, 30, 0.90) !important;
+    backdrop-filter: saturate(180%) blur(40px) !important;
+    -webkit-backdrop-filter: saturate(180%) blur(40px) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5), 
+                0 0 0 0.5px rgba(255, 255, 255, 0.12) inset !important;
+}
+
+.popup-menu-boxpointer {
+    background-color: transparent !important;
+}
+
+.popup-menu {
+    background-color: transparent !important;
+}
+
+/* ============================================
+ * CALENDAR DROPDOWN
+ * ============================================ */
+
+.datemenu-calendar-column {
+    background-color: transparent !important;
+}
+
+.calendar {
+    background-color: transparent !important;
+}
+
+/* Remove ALL calendar day backgrounds */
+.calendar-day-base {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.calendar-day {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.calendar-day-with-events {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Add blue circle for today's date */
+.calendar-today,
+.calendar-day.calendar-today,
+.calendar-day-base.calendar-today {
+    background-color: #3584e4 !important;
+    border-radius: 999px !important;
+    color: white !important;
+}
+
+.calendar-week-number {
+    background-color: transparent !important;
+}
+
+.calendar-day-heading {
+    background-color: transparent !important;
+}
+
+/* Month header and navigation */
+.calendar-month-label {
+    background-color: transparent !important;
+}
+
+.calendar-month-header {
+    background-color: transparent !important;
+}
+
+/* Month navigation arrow buttons - remove grey circles */
+.pager-button,
+.calendar .pager-button,
+.calendar-month-header .pager-button {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.datemenu-today-button {
+    background-color: transparent !important;
+}
+
+/* ============================================
+ * NOTIFICATIONS/MESSAGES
+ * ============================================ */
+
+.message-list {
+    background-color: transparent !important;
+}
+
+.message-list-sections {
+    background-color: transparent !important;
+}
+
+.message-list-section,
+.message-list-section-list {
+    background-color: transparent !important;
+}
+
+.message {
+    background-color: rgba(48, 48, 52, 0.88) !important;
+    backdrop-filter: saturate(160%) blur(22px) !important;
+    -webkit-backdrop-filter: saturate(160%) blur(22px) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3),
+                0 0 0 0.5px rgba(255, 255, 255, 0.1) inset !important;
+}
+
+/* ============================================
+ * QUICK SETTINGS
+ * ============================================ */
+
+.quick-settings {
+    background-color: rgba(32, 32, 35, 0.88) !important;
+    backdrop-filter: saturate(180%) blur(30px) !important;
+    -webkit-backdrop-filter: saturate(180%) blur(30px) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5),
+                0 0 0 0.5px rgba(255, 255, 255, 0.12) inset !important;
+}
+
+.quick-settings-grid {
+    background-color: transparent !important;
+}
+
+.quick-toggle,
+.quick-menu-toggle {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    backdrop-filter: saturate(140%) blur(12px) !important;
+    -webkit-backdrop-filter: saturate(140%) blur(12px) !important;
+}
+
+.quick-toggle:hover,
+.quick-menu-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.16) !important;
+    backdrop-filter: saturate(180%) blur(15px) brightness(1.08) !important;
+}
+
+.quick-toggle-menu {
+    background-color: rgba(32, 32, 35, 0.85) !important;
+    backdrop-filter: saturate(180%) blur(28px) !important;
+    -webkit-backdrop-filter: saturate(180%) blur(28px) !important;
+}
+
+.quick-settings-system-item > StBoxLayout {
+    background-color: transparent !important;
+}
+
+/* ============================================
+ * LIGHT MODE
+ * ============================================ */
+
+@media (prefers-color-scheme: light) {
+    
+    .popup-menu-content {
+        background-color: rgba(242, 242, 247, 0.85) !important;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2), 
+                    0 0 0 0.5px rgba(0, 0, 0, 0.12) inset !important;
+    }
+    
+    .quick-settings,
+    .quick-toggle-menu {
+        background-color: rgba(242, 242, 247, 0.85) !important;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2),
+                    0 0 0 0.5px rgba(0, 0, 0, 0.12) inset !important;
+    }
+    
+    .message {
+        background-color: rgba(255, 255, 255, 0.85) !important;
+    }
+    
+    .quick-toggle,
+    .quick-menu-toggle {
+        background-color: rgba(255, 255, 255, 0.55) !important;
+    }
+    
+    /* Today's date in light mode */
+    .calendar-today,
+    .calendar-day.calendar-today,
+    .calendar-day-base.calendar-today {
+        background-color: #3584e4 !important;
+        color: white !important;
+    }
+}
